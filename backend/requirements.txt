@@ -1,0 +1,7 @@
+nats-py
+langgraph
+langchain-core
+pydantic
+pytest
+openai
+python-dotenv
